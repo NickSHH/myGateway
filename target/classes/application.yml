@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: myGateway
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 172.19.0.40:8848
+        username: nacos
+        password: admin123
